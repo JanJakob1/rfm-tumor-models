@@ -1,0 +1,54 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+datasets/
+experiments/
+archive/
+*.egg-info/
+*.egg
+*.whl
+
+# Virtual environments
+venv/
+env/
+my-env/
+.venv/
+.env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code / IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+
+# Data files and large outputs
+data/
+output/
+*.h5
+*.ckpt
+*.tar.gz
+*.zip
+*.npz
+
+# Coverage reports
+.coverage
+htmlcov/
+
+# MacOS/Windows system files
+.DS_Store
+Thumbs.db
